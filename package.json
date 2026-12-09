@@ -1,0 +1,1 @@
+{"name":"niraja-bhuja-store","private":true,"scripts":{"dev":"next dev","build":"next build","start":"serve out"},"dependencies":{"next":"^16.0.0","react":"^19.2.0","react-dom":"^19.2.0","serve":"^14.2.4","lucide-react":"^0.550.0","@fontsource/dm-sans":"^5.2.0","@fontsource/fraunces":"^5.2.0"}}

@@ -1,0 +1,17 @@
+{
+ "name":"Niraja Bhuja Store",
+ "demo":true,
+ "hero":"/bhuja.webp",
+ "shop":"/store.webp",
+ "address":["12, Swaad Gali, Patna, Bihar","१२, स्वाद गली, पटना, बिहार"],
+ "hours":["Daily, 9 AM – 8 PM","हर दिन, सुबह 9 से रात 8 बजे तक"],
+ "phone":"+91 XXXXX XXXXX",
+ "email":"niraja@example.com",
+ "weights":["250 g","500 g","1 kg"],
+ "products":[
+  {"name":["Masala Bhuja","मसाला भूजा"],"image":"/snack0.webp","prices":[50,95,180]},
+  {"name":["Aloo Bhujia","आलू भुजिया"],"image":"/snack1.webp","prices":[65,125,240]},
+  {"name":["Roasted Chana","भुना चना"],"image":"/snack2.webp","prices":[45,85,160]},
+  {"name":["Chivda Mix","चिवड़ा मिक्स"],"image":"/snack3.webp","prices":[60,115,220]}
+ ]
+}
